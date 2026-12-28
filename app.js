@@ -414,36 +414,7 @@ const CelebrationFX = (() => {
 })();
 
 /* ==========================================================================
-   5. COUNTDOWN TO DECEMBER 31, 2026
-   ========================================================================== */
-function initCountdown() {
-  const target = new Date(CONFIG.birthdayISO).getTime();
-  const cdWrap = $("#countdown");
-  const liveBadge = $("#countdownLive");
-
-  function tick() {
-    const diff = target - Date.now();
-    if (diff <= 0) {
-      cdWrap.classList.add("hidden");
-      liveBadge.classList.remove("hidden");
-      return;
-    }
-    const d = Math.floor(diff / 86400000);
-    const h = Math.floor(diff / 3600000) % 24;
-    const m = Math.floor(diff / 60000) % 60;
-    const s = Math.floor(diff / 1000) % 60;
-    $("#cdDays").textContent = String(d);
-    $("#cdHours").textContent = String(h).padStart(2, "0");
-    $("#cdMins").textContent = String(m).padStart(2, "0");
-    $("#cdSecs").textContent = String(s).padStart(2, "0");
-  }
-
-  tick();
-  setInterval(tick, 1000);
-}
-
-/* ==========================================================================
-   6. TYPING BIRTHDAY MESSAGE REVEAL
+   5. TYPING BIRTHDAY MESSAGE REVEAL
    ========================================================================== */
 function initBirthdayMessage() {
   const targetEl = $("#birthdayMessage");
@@ -1467,7 +1438,6 @@ function initGrandSurprise() {
 document.addEventListener("DOMContentLoaded", () => {
   initScrollAndNav();
   initGalaxyCanvas();
-  initCountdown();
   initBirthdayMessage();
   initMusicPlayer();
   initArcade();
