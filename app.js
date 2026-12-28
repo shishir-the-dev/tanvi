@@ -1279,7 +1279,7 @@ function mountPopBalloons(titleEl, root) {
   const msgEl = $("#blMsg", root);
   const actionsEl = $("#blActions", root);
 
-  const balloonIcons = ["🎈", "🎈", "💜", "🩷", "🩵"];
+  const balloonIcons = ["🎈", "🎈", "🎂", "🎊", "🎁"];
   const burstColors = ["#ff77cb", "#b884ff", "#46b5ff", "#ffe09a", "#ffffff"];
   let score = 0;
   let left = 30;
