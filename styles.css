@@ -1568,7 +1568,7 @@ img {
   margin: 12px auto 0;
 }
 
-.memory-card {
+.memory-grid .memory-card {
   position: relative;
   aspect-ratio: 1;
   perspective: 700px;
